@@ -14,7 +14,7 @@ app폴더에 해당하는 소스는 다음과 같습니다.
 * Reminder
 * NewReminderActivity
 * ReminderApp
-* [[ReminderRepository]]
+* ReminderRepository
 
 프로젝트 구성
 ============
