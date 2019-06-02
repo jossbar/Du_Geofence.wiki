@@ -1,6 +1,25 @@
-GeoFence
+GEOFENCE 폴더
 ========
 
+app폴더에 해당하는 소스는 다음과 같습니다.
+### xml 소스
+
+* activity_map
+* activity_new_reminder 
+
+### java 클래스
+
+* BaseActivity
+* Library
+* Reminder
+* NewReminderActivity
+* ReminderApp
+* [[ReminderRepository]]
+
+프로젝트 구성
+============
+
+각 예제 프로젝트는 각자의 폴더 내에 존재합니다. 폴더에는 예제 소스 파일과 GEOFENCE를 위한 프로젝트 설정 파일이 포함되어 있습니다. 
 
 
 
@@ -15,28 +34,6 @@ GeoFence
 
 
 
-
-
-
-License
--------
-
-Copyright 2014 Google, Inc.
-
-Licensed to the Apache Software Foundation (ASF) under one or more contributor
-license agreements.  See the NOTICE file distributed with this work for
-additional information regarding copyright ownership.  The ASF licenses this
-file to you under the Apache License, Version 2.0 (the "License"); you may not
-use this file except in compliance with the License.  You may obtain a copy of
-the License at
-
-  http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
-WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.  See the
-License for the specific language governing permissions and limitations under
-the License.
 
 
 
