@@ -1,4 +1,4 @@
-GEOFENCE 폴더
+GEOFENCE 
 ========
 
 app폴더에 해당하는 소스는 다음과 같습니다.
